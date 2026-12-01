@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T17:00:21.052Z",
+  "generatedAt": "2026-12-01T17:07:21.025Z",
   "overall": "up",
   "targets": {
     "admin": {
@@ -8,9 +8,9 @@
       "state": "up",
       "misses": 0,
       "since": "2026-10-18T14:00:47.753Z",
-      "lastOk": "2026-12-01T17:00:21.052Z",
-      "lastCheck": "2026-12-01T17:00:21.052Z",
-      "responseMs": 236,
+      "lastOk": "2026-12-01T17:07:21.025Z",
+      "lastCheck": "2026-12-01T17:07:21.025Z",
+      "responseMs": 123,
       "reason": null,
       "incidentFrom": null
     },
@@ -20,9 +20,9 @@
       "state": "up",
       "misses": 0,
       "since": "2026-10-18T14:00:47.753Z",
-      "lastOk": "2026-12-01T17:00:21.052Z",
-      "lastCheck": "2026-12-01T17:00:21.052Z",
-      "responseMs": 324,
+      "lastOk": "2026-12-01T17:07:21.025Z",
+      "lastCheck": "2026-12-01T17:07:21.025Z",
+      "responseMs": 164,
       "reason": null,
       "incidentFrom": null
     }
@@ -34,7 +34,7 @@
       "vert": "https://www.vercel-status.com",
       "indikator": "none",
       "beskrivelse": "All Systems Operational",
-      "hentet": "2026-12-01T16:35:21.876Z",
+      "hentet": "2026-12-01T17:07:21.638Z",
       "feil": null
     },
     {
@@ -43,7 +43,7 @@
       "vert": "https://status.upstash.com",
       "indikator": "none",
       "beskrivelse": "All Systems Operational",
-      "hentet": "2026-12-01T16:35:21.912Z",
+      "hentet": "2026-12-01T17:07:21.700Z",
       "feil": null
     },
     {
@@ -52,7 +52,7 @@
       "vert": "https://www.cloudflarestatus.com",
       "indikator": "minor",
       "beskrivelse": "Partially Degraded Service",
-      "hentet": "2026-12-01T16:35:21.859Z",
+      "hentet": "2026-12-01T17:07:21.660Z",
       "feil": null
     },
     {
@@ -61,7 +61,7 @@
       "vert": "https://www.githubstatus.com",
       "indikator": "none",
       "beskrivelse": "All Systems Operational",
-      "hentet": "2026-12-01T16:35:21.808Z",
+      "hentet": "2026-12-01T17:07:21.625Z",
       "feil": null
     }
   ]
