@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:49:40.835Z",
+  "generatedAt": "2026-12-08T10:56:40.825Z",
   "overall": "up",
   "targets": {
     "admin": {
@@ -8,9 +8,9 @@
       "state": "up",
       "misses": 0,
       "since": "2026-10-18T14:00:47.753Z",
-      "lastOk": "2026-12-08T10:49:40.835Z",
-      "lastCheck": "2026-12-08T10:49:40.835Z",
-      "responseMs": 546,
+      "lastOk": "2026-12-08T10:56:40.825Z",
+      "lastCheck": "2026-12-08T10:56:40.825Z",
+      "responseMs": 644,
       "reason": null,
       "incidentFrom": null
     },
@@ -20,9 +20,9 @@
       "state": "up",
       "misses": 0,
       "since": "2026-10-18T14:00:47.753Z",
-      "lastOk": "2026-12-08T10:49:40.835Z",
-      "lastCheck": "2026-12-08T10:49:40.835Z",
-      "responseMs": 626,
+      "lastOk": "2026-12-08T10:56:40.825Z",
+      "lastCheck": "2026-12-08T10:56:40.825Z",
+      "responseMs": 457,
       "reason": null,
       "incidentFrom": null
     }
