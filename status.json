@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T19:21:40.823Z",
+  "generatedAt": "2026-12-10T19:28:40.824Z",
   "overall": "up",
   "targets": {
     "admin": {
@@ -8,9 +8,9 @@
       "state": "up",
       "misses": 0,
       "since": "2026-10-18T14:00:47.753Z",
-      "lastOk": "2026-12-10T19:21:40.823Z",
-      "lastCheck": "2026-12-10T19:21:40.823Z",
-      "responseMs": 214,
+      "lastOk": "2026-12-10T19:28:40.824Z",
+      "lastCheck": "2026-12-10T19:28:40.824Z",
+      "responseMs": 594,
       "reason": null,
       "incidentFrom": null
     },
@@ -20,9 +20,9 @@
       "state": "up",
       "misses": 0,
       "since": "2026-10-18T14:00:47.753Z",
-      "lastOk": "2026-12-10T19:21:40.823Z",
-      "lastCheck": "2026-12-10T19:21:40.823Z",
-      "responseMs": 229,
+      "lastOk": "2026-12-10T19:28:40.824Z",
+      "lastCheck": "2026-12-10T19:28:40.824Z",
+      "responseMs": 270,
       "reason": null,
       "incidentFrom": null
     }
@@ -34,7 +34,7 @@
       "vert": "https://www.vercel-status.com",
       "indikator": "none",
       "beskrivelse": "All Systems Operational",
-      "hentet": "2026-12-10T18:56:41.756Z",
+      "hentet": "2026-12-10T19:28:41.443Z",
       "feil": null
     },
     {
@@ -43,7 +43,7 @@
       "vert": "https://status.upstash.com",
       "indikator": "none",
       "beskrivelse": "All Systems Operational",
-      "hentet": "2026-12-10T18:56:41.603Z",
+      "hentet": "2026-12-10T19:28:41.396Z",
       "feil": null
     },
     {
@@ -52,16 +52,16 @@
       "vert": "https://www.cloudflarestatus.com",
       "indikator": "minor",
       "beskrivelse": "Partially Degraded Service",
-      "hentet": "2026-12-10T18:56:42.586Z",
+      "hentet": "2026-12-10T19:28:42.288Z",
       "feil": null
     },
     {
       "navn": "GitHub",
       "rolle": "denne siden",
       "vert": "https://www.githubstatus.com",
-      "indikator": "minor",
-      "beskrivelse": "Partially Degraded Service",
-      "hentet": "2026-12-10T18:56:41.384Z",
+      "indikator": "none",
+      "beskrivelse": "All Systems Operational",
+      "hentet": "2026-12-10T19:28:41.190Z",
       "feil": null
     }
   ]
