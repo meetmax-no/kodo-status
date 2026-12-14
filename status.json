@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T10:00:09.553Z",
+  "generatedAt": "2026-12-14T10:07:09.559Z",
   "overall": "up",
   "targets": {
     "admin": {
@@ -8,9 +8,9 @@
       "state": "up",
       "misses": 0,
       "since": "2026-10-18T14:00:47.753Z",
-      "lastOk": "2026-12-14T10:00:09.553Z",
-      "lastCheck": "2026-12-14T10:00:09.553Z",
-      "responseMs": 130,
+      "lastOk": "2026-12-14T10:07:09.559Z",
+      "lastCheck": "2026-12-14T10:07:09.559Z",
+      "responseMs": 209,
       "reason": null,
       "incidentFrom": null
     },
@@ -20,9 +20,9 @@
       "state": "up",
       "misses": 0,
       "since": "2026-10-18T14:00:47.753Z",
-      "lastOk": "2026-12-14T10:00:09.553Z",
-      "lastCheck": "2026-12-14T10:00:09.553Z",
-      "responseMs": 206,
+      "lastOk": "2026-12-14T10:07:09.559Z",
+      "lastCheck": "2026-12-14T10:07:09.559Z",
+      "responseMs": 218,
       "reason": null,
       "incidentFrom": null
     }
@@ -34,17 +34,17 @@
       "vert": "https://www.vercel-status.com",
       "indikator": "none",
       "beskrivelse": "All Systems Operational",
-      "hentet": "2026-12-14T09:35:10.120Z",
+      "hentet": "2026-12-14T10:07:10.332Z",
       "feil": null
     },
     {
       "navn": "Upstash",
       "rolle": "databasene",
       "vert": "https://status.upstash.com",
-      "indikator": null,
-      "beskrivelse": null,
-      "hentet": "2026-12-14T09:35:16.003Z",
-      "feil": "tidsavbrudd"
+      "indikator": "none",
+      "beskrivelse": "All Systems Operational",
+      "hentet": "2026-12-14T10:07:10.474Z",
+      "feil": null
     },
     {
       "navn": "Cloudflare",
@@ -52,7 +52,7 @@
       "vert": "https://www.cloudflarestatus.com",
       "indikator": "minor",
       "beskrivelse": "Partially Degraded Service",
-      "hentet": "2026-12-14T09:35:10.062Z",
+      "hentet": "2026-12-14T10:07:10.281Z",
       "feil": null
     },
     {
@@ -61,7 +61,7 @@
       "vert": "https://www.githubstatus.com",
       "indikator": "none",
       "beskrivelse": "All Systems Operational",
-      "hentet": "2026-12-14T09:35:10.029Z",
+      "hentet": "2026-12-14T10:07:10.247Z",
       "feil": null
     }
   ]
