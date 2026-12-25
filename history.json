@@ -1,14 +1,14 @@
 [
   {
     "date": "2026-12-25",
-    "checks": 16,
-    "degraded": 0,
+    "checks": 17,
+    "degraded": 1,
     "down": 0,
     "bolker": [
       {
-        "checks": 16,
+        "checks": 17,
         "down": 0,
-        "degraded": 0
+        "degraded": 1
       },
       {
         "checks": 0,
