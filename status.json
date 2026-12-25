@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T00:49:57.198Z",
-  "overall": "degraded",
+  "generatedAt": "2026-12-25T00:56:57.197Z",
+  "overall": "up",
   "targets": {
     "admin": {
       "label": "Administrasjon",
@@ -8,22 +8,22 @@
       "state": "up",
       "misses": 0,
       "since": "2026-10-18T14:00:47.753Z",
-      "lastOk": "2026-12-25T00:49:57.198Z",
-      "lastCheck": "2026-12-25T00:49:57.198Z",
-      "responseMs": 113,
+      "lastOk": "2026-12-25T00:56:57.197Z",
+      "lastCheck": "2026-12-25T00:56:57.197Z",
+      "responseMs": 139,
       "reason": null,
       "incidentFrom": null
     },
     "demo": {
       "label": "Kundepod",
       "detail": "Representativ kundeinstallasjon (demo)",
-      "state": "degraded",
-      "misses": 1,
-      "since": "2026-12-25T00:49:57.198Z",
-      "lastOk": "2026-12-25T00:42:57.198Z",
-      "lastCheck": "2026-12-25T00:49:57.198Z",
-      "responseMs": 15000,
-      "reason": "tidsavbrudd etter 15000 ms",
+      "state": "up",
+      "misses": 0,
+      "since": "2026-12-25T00:56:57.197Z",
+      "lastOk": "2026-12-25T00:56:57.197Z",
+      "lastCheck": "2026-12-25T00:56:57.197Z",
+      "responseMs": 208,
+      "reason": null,
       "incidentFrom": null
     }
   },
