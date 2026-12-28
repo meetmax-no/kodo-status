@@ -1,8 +1,8 @@
 [
   {
     "date": "2026-12-28",
-    "checks": 194,
-    "degraded": 0,
+    "checks": 195,
+    "degraded": 1,
     "down": 0,
     "bolker": [
       {
@@ -16,9 +16,9 @@
         "degraded": 0
       },
       {
-        "checks": 50,
+        "checks": 51,
         "down": 0,
-        "degraded": 0
+        "degraded": 1
       }
     ],
     "incidents": []
